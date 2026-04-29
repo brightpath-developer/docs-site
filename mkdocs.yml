@@ -1,0 +1,14 @@
+site_name: Brightpath Docs
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Install: install.md
+  - Configuration: configuration.md
+  - API:
+      - Overview: api/index.md
+      - Payments: api/payments.md
+      - Storefront: api/storefront.md
+  - Guides:
+      - Checkout: guides/checkout.md
+      - Refunds: guides/refunds.md
+  - FAQ: faq.md
