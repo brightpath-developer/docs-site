@@ -12,3 +12,4 @@ nav:
       - Checkout: guides/checkout.md
       - Refunds: guides/refunds.md
   - FAQ: faq.md
+  - Changelog: changelog.md
