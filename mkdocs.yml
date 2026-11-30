@@ -13,3 +13,5 @@ nav:
       - Refunds: guides/refunds.md
   - FAQ: faq.md
   - Changelog: changelog.md
+theme:
+  name: material
